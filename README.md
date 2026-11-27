@@ -3,7 +3,7 @@ SINSY OFFLINE — PORTABLE BUILD FOR SINGING SYNTHESIS
 
 Build version: 1.0
 Date: 27.11.2026
-Build author: KumoKa4V
+Build author: KimiNoNamida
 ----------------------------------------------------------------
 1. WHAT THIS IS
 ----------------------------------------------------------------
