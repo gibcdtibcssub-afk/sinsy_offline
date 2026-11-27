@@ -1,4 +1,3 @@
-[How To Use.txt](https://github.com/user-attachments/files/35530094/How.To.Use.txt)
 ================================================================
   SINSY OFFLINE — PORTABLE BUILD FOR SINGING SYNTHESIS
 ================================================================
