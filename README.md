@@ -1,5 +1,4 @@
-================================================================
-  SINSY OFFLINE — PORTABLE BUILD FOR SINGING SYNTHESIS
+SINSY OFFLINE — PORTABLE BUILD FOR SINGING SYNTHESIS
 ================================================================
 
 Build version: 1.0
